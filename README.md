@@ -90,9 +90,14 @@ ________________________________________________________________________________
 **5. Run MCP Servers**
 BIM Server (bim_server.py) – StdIO Transport
 python3 bim_server.py
+<img width="1267" height="643" alt="Screenshot 2026-01-22 at 00 18 45" src="https://github.com/user-attachments/assets/5eee633b-cc4a-47a9-8042-1b8756a56291" />
+
 
 Site Intelligence Server (site_server.py) – Streamable HTTP Transport
 python3 site_server.py
+<img width="1063" height="643" alt="Screenshot 2026-01-22 at 00 18 11" src="https://github.com/user-attachments/assets/211bd3f4-f141-401f-a0ef-b0a4c2e9aa93" />
+
+
 
 _______________________________________________________________________________________________________________________
 
@@ -100,7 +105,13 @@ ________________________________________________________________________________
 **6. Run the Client (client.py)**
 python3 client.py
 
+<img width="1267" height="527" alt="Screenshot 2026-01-22 at 00 19 12" src="https://github.com/user-attachments/assets/95f1be28-544c-4f8a-b3d5-10a4364a5eef" />
+
+<img width="1267" height="527" alt="Screenshot 2026-01-22 at 00 19 33" src="https://github.com/user-attachments/assets/fd4824c9-ee5d-4df8-8d81-23f35f4428a2" />
+
+
 
 The client connects to the MCP servers, inspects a site pillar, queries BIM design specs, validates against Montreal codes, and outputs an engineering recommendation.
+
 
 
