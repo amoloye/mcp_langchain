@@ -6,7 +6,7 @@ ________________________________________________________________________________
 
 
 
-##Features
+**Features**
 
 Live Feed Analysis – Inspect cracks and structural issues using MCP tools.
 
@@ -21,6 +21,7 @@ Streaming & Async Support – Real-time crack progression and live data analysis
 
 _______________________________________________________________________________________________________________________
 
+**Project Structure**
 
 mcp_langchain/
 │
@@ -36,21 +37,22 @@ mcp_langchain/
 _______________________________________________________________________________________________________________________
 
 
-##Getting Started
-###1. Initialize Project with UV
+**Getting Started**
+
+**1. Initialize Project with UV**
 uv init <Project Name>
 cd <Project Name>
 
 _______________________________________________________________________________________________________________________
 
-###2. Create & Activate Virtual Environment
+**2. Create & Activate Virtual Environment**
 uv venv
 Copy the "Activate with:" path and run it in terminal
 
 _______________________________________________________________________________________________________________________
 
 
-###3. Install Required Libraries
+**3. Install Required Libraries**
 
 LangChain + Groq:
 
@@ -73,19 +75,19 @@ langchain
 _______________________________________________________________________________________________________________________
 
 
-###4. Configure Environment
+**4. Configure Environment**
 
 Create a .env file in the project root:
 
 GROQ_API_KEY=gsk_your_actual_key_here
 
 
-Security Note: .env is ignored by Git. Never commit your API keys.
+Security Note:  Please don't forget to commit your API keys.
 
 _______________________________________________________________________________________________________________________
 
 
-###5. Run MCP Servers
+**5. Run MCP Servers**
 BIM Server (bim_server.py) – StdIO Transport
 python3 bim_server.py
 
@@ -95,9 +97,10 @@ python3 site_server.py
 _______________________________________________________________________________________________________________________
 
 
-###6. Run the Client (client.py)
+**6. Run the Client (client.py)**
 python3 client.py
 
 
 The client connects to the MCP servers, inspects a site pillar, queries BIM design specs, validates against Montreal codes, and outputs an engineering recommendation.
+
 
